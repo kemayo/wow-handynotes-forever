@@ -21,6 +21,7 @@ forever.lua
 shared\books.lua
 shared\dungeonentrances.lua
 shared\flightmaster.lua
+shared\scarletbanner.lua
 
 zones\AlteracMountains.lua
 zones\ArathiHighlands.lua
