@@ -19,6 +19,7 @@ constants.lua
 forever.lua
 
 shared\books.lua
+shared\dungeonentrances.lua
 shared\flightmaster.lua
 
 zones\AlteracMountains.lua
