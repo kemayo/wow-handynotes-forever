@@ -73,7 +73,6 @@ ns.RegisterPoints(ns.LOCHMODAN, {
 }, SPIRITHEALER)
 ns.RegisterPoints(ns.REDRIDGEMOUNTAINS, {
 	[15805650] = {},
-	[20805650] = {},
 }, SPIRITHEALER)
 ns.RegisterPoints(ns.SEARINGGORGE, {
 	[35502260] = {},
