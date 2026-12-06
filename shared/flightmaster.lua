@@ -105,7 +105,7 @@ if faction == "Alliance" then
 		[62203640] = {note="{npc:11138}"}, -- Maethrya
 	}, FLIGHTMASTER)
 	ns.RegisterPoints(ns.REDRIDGEMOUNTAINS, {
-		[30405920] = {note="{npc:931}"}, -- Ariena Stormfeather
+		[25515940] = {note="{npc:931}"}, -- Ariena Stormfeather
 	}, FLIGHTMASTER)
 elseif faction == "Horde" then
 	ns.RegisterPoints(ns.STRANGLETHORNVALE, {
