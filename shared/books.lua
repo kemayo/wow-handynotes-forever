@@ -102,7 +102,7 @@ ns.RegisterPoints(ns.DARKSHORE, {
 }, BOOK)
 ns.RegisterPoints(ns.THEBARRENS, {
 	[62703630] = {quest=79097, loot={208800}, inbag=208800}, -- Baxtan: On Destructive Magics
-	[46003650] = {quest=78143, loot={209846}, inbag=209846, note="In the caves at the Wailing Caverns entrance, on the left as you face the instance portal"}, -- Secrets of the Dreamers
+	[45363464] = {quest=78143, loot={209846}, inbag=209846, note="In the caves at the Wailing Caverns entrance, on the left as you face the instance portal"}, -- Secrets of the Dreamers
 	[56300880] = {quest=78145, loot={209847}, inbag=209847}, -- Arcanic Systems Manual
 }, BOOK)
 ns.RegisterPoints(ns.STONETALONMOUNTAINS, {
