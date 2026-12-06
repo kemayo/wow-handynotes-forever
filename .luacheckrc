@@ -16,7 +16,10 @@ ignore = {
 
 read_globals = {
     "BAG_FILTER_JUNK",
+    "C_Map",
     "GLYPHS",
+    "Lerp",
+    "LibStub",
     "MINIMAP_TRACKING_FLIGHTMASTER",
     "TUTORIAL_TITLE35",
     "UnitFactionGroup",
