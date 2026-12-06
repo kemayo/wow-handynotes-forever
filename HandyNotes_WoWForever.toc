@@ -22,6 +22,7 @@ shared\books.lua
 shared\dungeonentrances.lua
 shared\flightmaster.lua
 shared\scarletbanner.lua
+shared\spirithealers.lua
 
 zones\AlteracMountains.lua
 zones\ArathiHighlands.lua
