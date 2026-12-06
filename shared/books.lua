@@ -35,14 +35,14 @@ local LIBRARIAN = ns.nodeMaker{
 ns.RegisterPoints(ns.STORMWINDCITY, {
 	[49008640] = {npc=211033, requires=ALLIANCE}, -- Garion Wendell
 }, LIBRARIAN{translate={[ns.ELWYNNFOREST]=true}})
-ns.RegisterPoints(1458, { -- Undercity
+ns.RegisterPoints(ns.UNDERCITY, {
 	[73603300] = {npc=211022, requires=HORDE}, -- Owen Thadd
 }, LIBRARIAN{translate={[ns.TIRISFALGLADES]=true}})
 
-ns.RegisterPoints(1455, { -- Ironforge
+ns.RegisterPoints(ns.IRONFORGE, {
 	[75701050] = {quest=79091, loot={203754}, inbag=203754, requires=ALLIANCE}, -- Archmage Antonidas: The Unabridged Autobiography
 }, BK{translate={[ns.DUNMOROGH]=true}})
-ns.RegisterPoints(1454, { -- Orgrimmar
+ns.RegisterPoints(ns.ORGRIMMAR, {
 	[38707840] = {quest=79094, loot={207972}, inbag=207972, requires=HORDE, note="Trace the mural"}, -- The Lessons of Ta'zo
 }, BK{translate={[ns.DUROTAR]=true}})
 
