@@ -4,6 +4,9 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 	[43007780] = { -- Brimgore
 		quest=nil,
 		npc=4339,
+		loot={
+			285063, -- Black Brood Battleguards
+		},
 	},
 	[59400960] = { -- Burgle Eye
 		-- [57301700, 57501720, 59000900, 59400960, 62001920, 62400820, 62600800]
@@ -51,6 +54,9 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 	[36606260] = { -- Oozeworm
 		quest=nil,
 		npc=14237,
+		loot={
+			285088, -- Ooze Dripping Robes
+		},
 	},
 	[46405480] = { -- Ripscale
 		quest=nil,
