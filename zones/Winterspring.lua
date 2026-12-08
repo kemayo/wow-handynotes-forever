@@ -48,6 +48,8 @@ ns.RegisterPoints(ns.WINTERSPRING, {
 		npc=10197,
 		loot={
 			284262, -- Howling Hide
+		},
+		loot_shared={
 			285284, -- Balanced Knives
 		},
 	},

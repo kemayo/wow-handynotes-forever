@@ -22,6 +22,9 @@ ns.RegisterPoints(ns.FELWOOD, {
 		loot={
 			284215, -- Ancient Lichen Vestments
 		},
+		loot_shared={
+			285284, -- Balanced Knives
+		},
 	},
 	[43404020] = { -- Immolatus
 		quest=nil,

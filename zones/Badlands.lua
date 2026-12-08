@@ -74,5 +74,8 @@ ns.RegisterPoints(ns.BADLANDS, {
 			282558, -- Firebird's Cowl
 			282559, -- Fallen Adventurer's Femur
 		},
+		loot_shared={
+			285284, -- Balanced Knives
+		},
 	},
 })

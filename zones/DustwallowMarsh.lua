@@ -15,6 +15,9 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 		loot={
 			285095, -- Twitching Eye
 		},
+		loot_shared={
+			285283, -- Serrated Axes
+		},
 	},
 	[31002060] = { -- Darkmist Widow
 		-- [30402080, 31002040, 31002060]
@@ -31,12 +34,18 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 		loot={
 			285100, -- Serrated Raptor Teeth
 		},
+		loot_shared={
+			285283, -- Serrated Axes
+		},
 	},
 	[39601900] = { -- Drogoth the Roamer
 		quest=nil,
 		npc=14231,
 		loot={
 			285089, -- Swamp Roamer's Band
+		},
+		loot_shared={
+			285283, -- Serrated Axes
 		},
 	},
 	[53406540] = { -- Hayoc
